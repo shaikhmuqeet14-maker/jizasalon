@@ -1,0 +1,1424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Jiza Salon | Glow, Glam & Slay</title>
+
+<meta name="description" content="Jiza Salon - Haircut, Colour, Smoothing, Extensions, Makeup and Beauty Services in N-3 CIDCO, Sambhajinagar.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#0d0b0c;
+    color:#fff;
+}
+
+:root{
+    --gold:#d6ae67;
+    --gold-light:#f2d79d;
+    --dark:#0d0b0c;
+    --dark2:#171315;
+    --cream:#f7efe4;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+img{
+    width:100%;
+    display:block;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:1000;
+    background:rgba(10,8,9,.82);
+    backdrop-filter:blur(15px);
+    border-bottom:1px solid rgba(214,174,103,.2);
+}
+
+.nav-inner{
+    max-width:1200px;
+    margin:auto;
+    padding:16px 25px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-family:'Cormorant Garamond',serif;
+    font-size:34px;
+    font-weight:700;
+    color:var(--gold-light);
+    letter-spacing:2px;
+}
+
+.logo span{
+    display:block;
+    font-family:'Poppins',sans-serif;
+    font-size:9px;
+    letter-spacing:4px;
+    text-align:center;
+    color:#fff;
+}
+
+.nav-links{
+    display:flex;
+    gap:30px;
+    align-items:center;
+}
+
+.nav-links a{
+    font-size:13px;
+    color:#ddd;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:var(--gold);
+}
+
+.nav-btn{
+    background:var(--gold);
+    color:#111 !important;
+    padding:11px 20px;
+    border-radius:30px;
+    font-weight:600;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    min-height:100vh;
+    position:relative;
+    display:flex;
+    align-items:center;
+    overflow:hidden;
+    background:
+    linear-gradient(90deg,rgba(10,7,8,.96) 20%,rgba(10,7,8,.68) 50%,rgba(10,7,8,.25)),
+    url("https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1800&q=85");
+    background-size:cover;
+    background-position:center;
+}
+
+.hero-content{
+    max-width:1200px;
+    width:100%;
+    margin:auto;
+    padding:130px 25px 80px;
+}
+
+.small-title{
+    color:var(--gold-light);
+    text-transform:uppercase;
+    letter-spacing:5px;
+    font-size:13px;
+    margin-bottom:15px;
+}
+
+.hero h1{
+    font-family:'Cormorant Garamond',serif;
+    font-size:clamp(65px,9vw,120px);
+    line-height:.85;
+    font-weight:600;
+    max-width:800px;
+}
+
+.hero h1 span{
+    color:var(--gold-light);
+}
+
+.hero p{
+    max-width:580px;
+    margin-top:30px;
+    color:#ddd;
+    line-height:1.8;
+    font-size:15px;
+}
+
+.hero-buttons{
+    display:flex;
+    gap:15px;
+    margin-top:35px;
+    flex-wrap:wrap;
+}
+
+.btn{
+    padding:15px 28px;
+    border-radius:40px;
+    font-size:13px;
+    font-weight:600;
+    transition:.3s;
+    display:inline-block;
+}
+
+.btn-gold{
+    background:var(--gold);
+    color:#111;
+}
+
+.btn-gold:hover{
+    transform:translateY(-3px);
+    background:var(--gold-light);
+}
+
+.btn-outline{
+    border:1px solid rgba(255,255,255,.5);
+}
+
+.btn-outline:hover{
+    border-color:var(--gold);
+    color:var(--gold);
+}
+
+/* ================= COMMON ================= */
+
+section{
+    padding:100px 25px;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+}
+
+.section-heading{
+    text-align:center;
+    margin-bottom:55px;
+}
+
+.section-heading .eyebrow{
+    color:var(--gold);
+    font-size:12px;
+    text-transform:uppercase;
+    letter-spacing:4px;
+}
+
+.section-heading h2{
+    font-family:'Cormorant Garamond',serif;
+    font-size:60px;
+    font-weight:600;
+    margin:10px 0;
+}
+
+.section-heading p{
+    max-width:600px;
+    margin:auto;
+    color:#aaa;
+    font-size:14px;
+    line-height:1.8;
+}
+
+/* ================= INTRO ================= */
+
+.intro{
+    background:#f4eee6;
+    color:#171315;
+}
+
+.intro-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:70px;
+    align-items:center;
+}
+
+.intro-image{
+    height:550px;
+    overflow:hidden;
+}
+
+.intro-image img{
+    height:100%;
+    object-fit:cover;
+}
+
+.intro-text .eyebrow{
+    color:#9b7131;
+    letter-spacing:4px;
+    font-size:12px;
+}
+
+.intro-text h2{
+    font-family:'Cormorant Garamond',serif;
+    font-size:60px;
+    line-height:.95;
+    margin:15px 0 25px;
+}
+
+.intro-text p{
+    color:#666;
+    line-height:1.9;
+    margin-bottom:20px;
+}
+
+.features{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:15px;
+    margin-top:30px;
+}
+
+.feature{
+    border-top:1px solid #d5c9bb;
+    padding-top:14px;
+    font-size:13px;
+}
+
+.feature strong{
+    display:block;
+    color:#171315;
+    margin-bottom:5px;
+}
+
+/* ================= SERVICES ================= */
+
+.services{
+    background:#100d0f;
+}
+
+.service-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.service-card{
+    background:#191516;
+    border:1px solid rgba(214,174,103,.16);
+    padding:35px 30px;
+    transition:.4s;
+}
+
+.service-card:hover{
+    transform:translateY(-8px);
+    border-color:var(--gold);
+}
+
+.service-icon{
+    font-size:35px;
+    margin-bottom:20px;
+}
+
+.service-card h3{
+    font-family:'Cormorant Garamond',serif;
+    font-size:30px;
+    color:var(--gold-light);
+}
+
+.service-card p{
+    color:#999;
+    font-size:13px;
+    line-height:1.8;
+    margin:12px 0 20px;
+}
+
+.service-card a{
+    color:var(--gold);
+    font-size:12px;
+    text-transform:uppercase;
+    letter-spacing:2px;
+}
+
+/* ================= GALLERY ================= */
+
+.gallery{
+    background:#f4eee6;
+    color:#111;
+}
+
+.gallery .section-heading p{
+    color:#666;
+}
+
+.gallery-grid{
+    columns:3;
+    column-gap:18px;
+}
+
+.gallery-item{
+    position:relative;
+    margin-bottom:18px;
+    overflow:hidden;
+    break-inside:avoid;
+}
+
+.gallery-item img{
+    transition:.6s;
+}
+
+.gallery-item:hover img{
+    transform:scale(1.06);
+}
+
+.gallery-label{
+    position:absolute;
+    left:15px;
+    bottom:15px;
+    background:rgba(10,8,9,.8);
+    padding:8px 13px;
+    font-size:11px;
+    letter-spacing:1px;
+    color:#fff;
+}
+
+/* ================= BEFORE AFTER ================= */
+
+.before-after{
+    background:#121012;
+}
+
+.ba-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.ba-card{
+    background:#1b1819;
+    overflow:hidden;
+    border:1px solid rgba(214,174,103,.15);
+}
+
+.ba-images{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    position:relative;
+}
+
+.ba-images div{
+    position:relative;
+}
+
+.ba-images img{
+    height:300px;
+    object-fit:cover;
+}
+
+.ba-label{
+    position:absolute;
+    top:12px;
+    left:12px;
+    background:#111;
+    padding:6px 10px;
+    font-size:9px;
+    letter-spacing:1px;
+}
+
+.ba-info{
+    padding:20px;
+}
+
+.ba-info h3{
+    font-family:'Cormorant Garamond',serif;
+    font-size:27px;
+    color:var(--gold-light);
+}
+
+.ba-info p{
+    color:#888;
+    font-size:12px;
+    margin-top:6px;
+}
+
+/* ================= MAKEUP ================= */
+
+.makeup{
+    background:#f4eee6;
+    color:#111;
+}
+
+.makeup-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:15px;
+}
+
+.makeup-card{
+    position:relative;
+    height:420px;
+    overflow:hidden;
+}
+
+.makeup-card img{
+    height:100%;
+    object-fit:cover;
+    transition:.5s;
+}
+
+.makeup-card:hover img{
+    transform:scale(1.07);
+}
+
+.makeup-card div{
+    position:absolute;
+    bottom:0;
+    left:0;
+    width:100%;
+    padding:30px 18px 18px;
+    background:linear-gradient(transparent,rgba(0,0,0,.85));
+    color:#fff;
+}
+
+.makeup-card h3{
+    font-family:'Cormorant Garamond',serif;
+    font-size:27px;
+}
+
+/* ================= INSTAGRAM ================= */
+
+.instagram{
+    text-align:center;
+    background:#0d0b0c;
+}
+
+.instagram-box{
+    max-width:750px;
+    margin:auto;
+    border:1px solid rgba(214,174,103,.2);
+    padding:55px 30px;
+}
+
+.instagram-box .insta-icon{
+    font-size:40px;
+}
+
+.instagram-box h2{
+    font-family:'Cormorant Garamond',serif;
+    font-size:50px;
+    color:var(--gold-light);
+}
+
+.instagram-box p{
+    color:#999;
+    margin:12px auto 25px;
+}
+
+/* ================= CTA ================= */
+
+.cta{
+    background:
+    linear-gradient(rgba(15,10,12,.82),rgba(15,10,12,.9)),
+    url("https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1800&q=85");
+    background-size:cover;
+    background-position:center;
+    text-align:center;
+}
+
+.cta h2{
+    font-family:'Cormorant Garamond',serif;
+    font-size:70px;
+    line-height:1;
+    color:#fff;
+}
+
+.cta h2 span{
+    color:var(--gold-light);
+}
+
+.cta p{
+    color:#ccc;
+    margin:20px auto 30px;
+}
+
+.phone{
+    font-size:25px;
+    color:var(--gold-light);
+    margin-bottom:25px;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+    background:#080708;
+    padding:55px 25px 25px;
+    border-top:1px solid rgba(214,174,103,.15);
+}
+
+.footer-grid{
+    max-width:1200px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:2fr 1fr 1fr;
+    gap:50px;
+}
+
+.footer-logo{
+    font-family:'Cormorant Garamond',serif;
+    font-size:45px;
+    color:var(--gold-light);
+}
+
+footer p{
+    color:#888;
+    font-size:13px;
+    line-height:1.8;
+    margin-top:12px;
+}
+
+footer h4{
+    color:#fff;
+    margin-bottom:15px;
+}
+
+footer a{
+    display:block;
+    color:#888;
+    font-size:13px;
+    margin:8px 0;
+}
+
+footer a:hover{
+    color:var(--gold);
+}
+
+.copyright{
+    max-width:1200px;
+    margin:40px auto 0;
+    padding-top:20px;
+    border-top:1px solid #222;
+    color:#666;
+    font-size:11px;
+    text-align:center;
+}
+
+/* ================= FLOATING WHATSAPP ================= */
+
+.whatsapp{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    width:58px;
+    height:58px;
+    border-radius:50%;
+    background:#25D366;
+    color:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:27px;
+    z-index:999;
+    box-shadow:0 8px 30px rgba(0,0,0,.4);
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:900px){
+
+    .nav-links{
+        display:none;
+    }
+
+    .hero{
+        min-height:90vh;
+        background-position:65% center;
+    }
+
+    .hero h1{
+        font-size:68px;
+    }
+
+    .intro-grid{
+        grid-template-columns:1fr;
+        gap:40px;
+    }
+
+    .intro-image{
+        height:450px;
+    }
+
+    .service-grid{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .ba-grid{
+        grid-template-columns:1fr;
+    }
+
+    .makeup-grid{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr 1fr;
+    }
+}
+
+@media(max-width:600px){
+
+    section{
+        padding:75px 18px;
+    }
+
+    .nav-inner{
+        padding:13px 18px;
+    }
+
+    .logo{
+        font-size:28px;
+    }
+
+    .hero-content{
+        padding:130px 20px 70px;
+    }
+
+    .hero h1{
+        font-size:58px;
+    }
+
+    .hero p{
+        font-size:13px;
+    }
+
+    .section-heading h2{
+        font-size:46px;
+    }
+
+    .intro-text h2{
+        font-size:48px;
+    }
+
+    .service-grid{
+        grid-template-columns:1fr;
+    }
+
+    .gallery-grid{
+        columns:2;
+        column-gap:10px;
+    }
+
+    .gallery-item{
+        margin-bottom:10px;
+    }
+
+    .ba-images img{
+        height:230px;
+    }
+
+    .makeup-grid{
+        grid-template-columns:1fr 1fr;
+        gap:8px;
+    }
+
+    .makeup-card{
+        height:300px;
+    }
+
+    .cta h2{
+        font-size:52px;
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr;
+        gap:30px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="navbar">
+
+<div class="nav-inner">
+
+<a href="#" class="logo">
+JIZA
+<span>SALON & BEAUTY</span>
+</a>
+
+<nav class="nav-links">
+
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#gallery">Gallery</a>
+<a href="#transformations">Before & After</a>
+<a href="#contact" class="nav-btn">Book Now</a>
+
+</nav>
+
+</div>
+
+</header>
+
+
+<!-- ================= HERO ================= -->
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<div class="small-title">Jiza Salon • Sambhajinagar</div>
+
+<h1>
+Glow.<br>
+<span>Glam.</span><br>
+Slay.
+</h1>
+
+<p>
+Glow, Glam & Slay this season only at Jiza Salon 👑
+<br>
+Where beauty meets confidence. Discover premium hair,
+makeup, nails and beauty treatments designed especially for you.
+</p>
+
+<div class="hero-buttons">
+
+<a href="tel:7641909090" class="btn btn-gold">
+📞 Book Your Slot
+</a>
+
+<a href="#services" class="btn btn-outline">
+Explore Services
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= INTRO ================= -->
+
+<section class="intro">
+
+<div class="container">
+
+<div class="intro-grid">
+
+<div class="intro-image">
+
+<img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=1000&q=85" alt="Jiza Salon Hair Service">
+
+</div>
+
+<div class="intro-text">
+
+<div class="eyebrow">WELCOME TO JIZA</div>
+
+<h2>
+Your Beauty.<br>
+Your Confidence.
+</h2>
+
+<p>
+We welcome you with warm energy, professional expertise
+and a passion for making you feel your absolute best.
+</p>
+
+<p>
+Jiza Salon specializes in modern haircuts, colour,
+smoothing services, extensions, treatments and beauty services.
+</p>
+
+<div class="features">
+
+<div class="feature">
+<strong>✦ Hair Specialist</strong>
+Haircut, Colour & Treatment
+</div>
+
+<div class="feature">
+<strong>✦ Beauty Experts</strong>
+Makeup & Glam Services
+</div>
+
+<div class="feature">
+<strong>✦ Premium Care</strong>
+Personalized Treatments
+</div>
+
+<div class="feature">
+<strong>✦ Welcoming Energy</strong>
+Feel beautiful, feel confident
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= SERVICES ================= -->
+
+<section class="services" id="services">
+
+<div class="container">
+
+<div class="section-heading">
+
+<div class="eyebrow">WHAT WE DO</div>
+
+<h2>Our Signature Services</h2>
+
+<p>
+From a fresh haircut to a complete glam transformation,
+our beauty specialists are here to make you shine.
+</p>
+
+</div>
+
+
+<div class="service-grid">
+
+
+<div class="service-card">
+
+<div class="service-icon">💇‍♀️</div>
+
+<h3>Haircut & Styling</h3>
+
+<p>
+Modern haircuts, blow-dry, styling and personalized
+looks that suit your face and personality.
+</p>
+
+<a href="tel:7641909090">Book Service →</a>
+
+</div>
+
+
+<div class="service-card">
+
+<div class="service-icon">🎨</div>
+
+<h3>Hair Colour</h3>
+
+<p>
+Global colour, highlights, balayage and beautiful
+colour transformations by our specialists.
+</p>
+
+<a href="tel:7641909090">Book Service →</a>
+
+</div>
+
+
+<div class="service-card">
+
+<div class="service-icon">✨</div>
+
+<h3>Smoothing</h3>
+
+<p>
+Smooth, manageable and glossy-looking hair with
+professional smoothing treatments.
+</p>
+
+<a href="tel:7641909090">Book Service →</a>
+
+</div>
+
+
+<div class="service-card">
+
+<div class="service-icon">👑</div>
+
+<h3>Hair Extensions</h3>
+
+<p>
+Add length, volume and glamour with beautiful
+hair extension transformations.
+</p>
+
+<a href="tel:7641909090">Book Service →</a>
+
+</div>
+
+
+<div class="service-card">
+
+<div class="service-icon">💄</div>
+
+<h3>Makeup</h3>
+
+<p>
+Party, bridal and special-event makeup looks
+crafted to make your occasion unforgettable.
+</p>
+
+<a href="tel:7641909090">Book Service →</a>
+
+</div>
+
+
+<div class="service-card">
+
+<div class="service-icon">💅</div>
+
+<h3>Nails</h3>
+
+<p>
+Elegant nail art, manicure-inspired looks and
+glamorous nail designs for every occasion.
+</p>
+
+<a href="tel:7641909090">Book Service →</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= GALLERY ================= -->
+
+<section class="gallery" id="gallery">
+
+<div class="container">
+
+<div class="section-heading">
+
+<div class="eyebrow">OUR WORK</div>
+
+<h2>Beauty Gallery</h2>
+
+<p>
+A collection of sample beauty inspirations.
+Replace these demo images with Jiza Salon's actual work photos.
+</p>
+
+</div>
+
+
+<div class="gallery-grid">
+
+
+<div class="gallery-item">
+
+<img src="https://images.unsplash.com/photo-1560869713-7d0a29430803?auto=format&fit=crop&w=900&q=85">
+
+<div class="gallery-label">HAIR STYLE</div>
+
+</div>
+
+
+<div class="gallery-item">
+
+<img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=900&q=85">
+
+<div class="gallery-label">HAIR COLOUR</div>
+
+</div>
+
+
+<div class="gallery-item">
+
+<img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=900&q=85">
+
+<div class="gallery-label">NAIL ART</div>
+
+</div>
+
+
+<div class="gallery-item">
+
+<img src="https://images.unsplash.com/photo-1487412912498-0447578fcca8?auto=format&fit=crop&w=900&q=85">
+
+<div class="gallery-label">MAKEUP</div>
+
+</div>
+
+
+<div class="gallery-item">
+
+<img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=900&q=85">
+
+<div class="gallery-label">HAIR STYLE</div>
+
+</div>
+
+
+<div class="gallery-item">
+
+<img src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=900&q=85">
+
+<div class="gallery-label">NAILS</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= BEFORE AFTER ================= -->
+
+<section class="before-after" id="transformations">
+
+<div class="container">
+
+<div class="section-heading">
+
+<div class="eyebrow">TRANSFORMATIONS</div>
+
+<h2>Before & After</h2>
+
+<p>
+Sample transformation section — perfect for showcasing
+Jiza Salon's real client results later.
+</p>
+
+</div>
+
+
+<div class="ba-grid">
+
+
+<div class="ba-card">
+
+<div class="ba-images">
+
+<div>
+
+<img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=700&q=85">
+
+<span class="ba-label">BEFORE</span>
+
+</div>
+
+<div>
+
+<img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=700&q=85">
+
+<span class="ba-label">AFTER</span>
+
+</div>
+
+</div>
+
+<div class="ba-info">
+
+<h3>Hair Transformation</h3>
+
+<p>Cut • Styling • Treatment</p>
+
+</div>
+
+</div>
+
+
+<div class="ba-card">
+
+<div class="ba-images">
+
+<div>
+
+<img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=700&q=85">
+
+<span class="ba-label">BEFORE</span>
+
+</div>
+
+<div>
+
+<img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=700&q=85">
+
+<span class="ba-label">AFTER</span>
+
+</div>
+
+</div>
+
+<div class="ba-info">
+
+<h3>Glam Transformation</h3>
+
+<p>Makeup • Styling • Finish</p>
+
+</div>
+
+</div>
+
+
+<div class="ba-card">
+
+<div class="ba-images">
+
+<div>
+
+<img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=700&q=85">
+
+<span class="ba-label">BEFORE</span>
+
+</div>
+
+<div>
+
+<img src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=700&q=85">
+
+<span class="ba-label">AFTER</span>
+
+</div>
+
+</div>
+
+<div class="ba-info">
+
+<h3>Nail Transformation</h3>
+
+<p>Nail Art • Glam • Finish</p>
+
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= MAKEUP ================= -->
+
+<section class="makeup">
+
+<div class="container">
+
+<div class="section-heading">
+
+<div class="eyebrow">GLAM LOOKS</div>
+
+<h2>Makeup & Beauty</h2>
+
+<p>
+Elegant beauty looks for parties, celebrations,
+weddings and every special moment.
+</p>
+
+</div>
+
+
+<div class="makeup-grid">
+
+
+<div class="makeup-card">
+
+<img src="https://images.unsplash.com/photo-1487412912498-0447578fcca8?auto=format&fit=crop&w=700&q=85">
+
+<div>
+<h3>Soft Glam</h3>
+</div>
+
+</div>
+
+
+<div class="makeup-card">
+
+<img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=700&q=85">
+
+<div>
+<h3>Party Makeup</h3>
+</div>
+
+</div>
+
+
+<div class="makeup-card">
+
+<img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=700&q=85">
+
+<div>
+<h3>Bridal Glam</h3>
+</div>
+
+</div>
+
+
+<div class="makeup-card">
+
+<img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=700&q=85">
+
+<div>
+<h3>Beauty Finish</h3>
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= INSTAGRAM ================= -->
+
+<section class="instagram">
+
+<div class="container">
+
+<div class="instagram-box">
+
+<div class="insta-icon">◎</div>
+
+<h2>Follow Our Glam</h2>
+
+<p>
+See more beauty inspiration, salon work and latest updates
+on our Instagram.
+</p>
+
+<a
+href="https://www.instagram.com/jiza_salon_/"
+target="_blank"
+class="btn btn-gold">
+Instagram @jiza_salon_
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= CTA ================= -->
+
+<section class="cta" id="contact">
+
+<div class="container">
+
+<h2>
+Ready to<br>
+<span>Glow & Slay?</span>
+</h2>
+
+<p>
+Book your appointment today and let Jiza Salon create
+your next beautiful look.
+</p>
+
+<div class="phone">
+📞 7641909090
+</div>
+
+<a href="tel:7641909090" class="btn btn-gold">
+BOOK YOUR SLOT NOW
+</a>
+
+</div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<div class="footer-grid">
+
+<div>
+
+<div class="footer-logo">JIZA</div>
+
+<p>
+Beauty, cosmetic & personal care salon specializing
+in haircuts, colour, smoothing, extensions,
+treatments, makeup and beauty services.
+</p>
+
+</div>
+
+
+<div>
+
+<h4>Quick Links</h4>
+
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#gallery">Gallery</a>
+<a href="#transformations">Before & After</a>
+
+</div>
+
+
+<div>
+
+<h4>Contact</h4>
+
+<p>
+📞 7641909090
+</p>
+
+<p>
+📍 N-3, CIDCO,<br>
+Sambhajinagar
+</p>
+
+<a href="https://www.instagram.com/jiza_salon_/" target="_blank">
+Instagram
+</a>
+
+</div>
+
+</div>
+
+
+<div class="copyright">
+
+© 2026 Jiza Salon. All Rights Reserved.
+
+</div>
+
+</footer>
+
+
+<!-- WHATSAPP -->
+
+<a
+class="whatsapp"
+href="https://wa.me/917641909090?text=Hello%20Jiza%20Salon,%20I%20want%20to%20book%20an%20appointment."
+target="_blank"
+aria-label="WhatsApp">
+◉
+</a>
+
+
+</body>
+</html>
